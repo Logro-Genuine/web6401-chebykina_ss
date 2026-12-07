@@ -1,0 +1,31 @@
+{
+    "/api/applications": {
+        "post": {
+            "message": "Заявка принята. Спасибо за интерес к курсу!"
+        }
+    },
+    "/api/results": {
+        "get": {
+            "data": [
+                {
+                    "course": "Основы HTML",
+                    "completed": 10,
+                    "total": 10,
+                    "score": 95
+                },
+                {
+                    "course": "Основы CSS",
+                    "completed": 3,
+                    "total": 12,
+                    "score": 85
+                },
+                {
+                    "course": "Первые шаги в Python",
+                    "completed": 0,
+                    "total": 15,
+                    "score": null
+                }
+            ]
+        }
+    }
+}
